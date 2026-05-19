@@ -1,0 +1,14 @@
+{
+    "logistic_regression": {
+        "train_auc": 0.9553326188948709,
+        "test_auc": 0.9551092689881671
+    },
+    "xgboost": {
+        "train_auc": 0.9813797501100603,
+        "test_auc": 0.9737155225310234
+    },
+    "random_forest": {
+        "train_auc": 0.9999997390480078,
+        "test_auc": 0.9698200841454103
+    }
+}
